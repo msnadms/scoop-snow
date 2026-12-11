@@ -1,12 +1,12 @@
 {
-    "version": "1.8.2",
+    "version": "1.9.0",
     "description": "A terminal emulator and AI workflow helper",
     "homepage": "https://github.com/msnadms/snow-terminal",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/msnadms/snow-terminal/releases/download/v1.8.2/snow-1.8.2-win-x64.zip",
-            "hash": "d13816a0147a0f699e2f3fdd7fe49706cba470762276aafe5470486f9ed5d194"
+            "url": "https://github.com/msnadms/snow-terminal/releases/download/v1.9.0/snow-1.9.0-win-x64.zip",
+            "hash": "2be53f34408c50c68cb84a5c7cba378aa22c38493e8b5f325101b4e1cdf606e2"
         }
     },
     "bin": "snow.exe",
